@@ -1,0 +1,14 @@
+node_modules/
+.next/
+data/
+data-demo/
+backups/
+.env
+.env.*
+!.env.example
+*.local.md
+.claude/settings.local.json
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+branding/

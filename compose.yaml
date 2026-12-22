@@ -1,0 +1,20 @@
+name: aircond-records
+
+services:
+  app:
+    build: .
+    image: aircond-records:latest
+    init: true
+    restart: unless-stopped
+    environment:
+      # Address used in customer links. When empty, the address the staff member opened is used.
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-}
+      # Start of every job number, for example SR-20260101-001.
+      JOB_PREFIX: ${JOB_PREFIX:-SR}
+    ports:
+      - "127.0.0.1:${APP_PORT:-13000}:3000" # not reachable from outside; put HTTPS in front of it
+    volumes:
+      - data:/data
+
+volumes:
+  data:

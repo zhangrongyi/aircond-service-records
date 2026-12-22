@@ -1,0 +1,11 @@
+node_modules
+.next
+.claude
+data
+data-demo
+backups
+.env*
+*.local.md
+*.tsbuildinfo
+.git
+branding
